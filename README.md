@@ -87,3 +87,41 @@ Kwame Asante is on a fixed amount
 Compile-time polymorphism: the two overloaded calculateBonus methods. The compiler picks one from the arguments.
 
 Run-time polymorphism: the overridden calculatePay() and getRole() methods. Java picks the version from the actual object while the program runs. So although the array type is Employee[], each object prints its own role.
+
+// q4-abstraction
+
+Run: `cd q4-abstraction`, then `javac *.java` and `java NotificationTest`
+
+Output:
+
+```
+SMS to 0241234567: Lectures start on Monday. (GHS 0.05)
+SMS to 0209876543: Reminder. Reminder. Reminder. ... (GHS 0.10)
+Email to student@st.ug.edu.gh: Your results are now available... (GHS 0.00)
+Push to tok_abc12345: Assignment 1 is due soon. (GHS 0.00)
+FAILED: invalid SMS recipient 12345
+Total cost: GHS 0.15
+SMS to 0241234567 scheduled for 2027-01-15 09:00
+SMS to 0209876543 scheduled for 2027-01-15 09:00
+Email to student@st.ug.edu.gh scheduled for 2027-01-15 09:00
+```
+
+Compiler error from new Notification(...):
+
+NotificationTest.java:18: error: illegal start of type
+new Notification("a", "b");
+^
+NotificationTest.java:18: error: invalid method declaration; return type required
+new Notification("a", "b");
+^
+NotificationTest.java:18: error: illegal start of type
+new Notification("a", "b");
+^
+3 errors
+
+
+Notification is abstract: it has methods with no body, so Java will not create an object of it. It is an abstract class because all notifications share fields, a constructor and send(). Schedulable is an interface because it only describes an ability that some notifications have (SMS and email, but not push).
+
+// AI use
+
+I used Claude (an AI tool). It explained the assignment and Git/IntelliJ setup, reviewed my code 

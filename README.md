@@ -63,3 +63,27 @@ overridden method is final
 1 error
 
 The method is declared final in Vehicle, so a subclass is not allowed to override it.
+
+// q3-polymorphism
+
+Run: `cd q3-polymorphism`, then `javac *.java` and `java PayrollTest`
+
+Output:
+
+```
+S001 | Akua Owusu | Salaried | GHS 4000.00
+H001 | Yaw Darko | Hourly | GHS 3500.00
+C001 | Esi Appiah | Commission | GHS 2750.00
+I001 | Kwame Asante | Intern | GHS 1200.00
+Total payroll: GHS 11450.00
+Default bonus: GHS 400.00
+15% bonus: GHS 600.00
+Akua Owusu is on a fixed amount
+Yaw Darko worked 170.0 hours
+Esi Appiah sold GHS 15000.00
+Kwame Asante is on a fixed amount
+```
+
+Compile-time polymorphism: the two overloaded calculateBonus methods. The compiler picks one from the arguments.
+
+Run-time polymorphism: the overridden calculatePay() and getRole() methods. Java picks the version from the actual object while the program runs. So although the array type is Employee[], each object prints its own role.

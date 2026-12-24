@@ -22,6 +22,7 @@ public class Vehicle {
     public double calculateFare(double km) {
         return baseFare + RATE_PER_KM * km;
     }
+
     public String getDetails(){
         return "Reg: " + registrationNumber + " | Capacity: " + capacity;
     }

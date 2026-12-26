@@ -1,8 +1,8 @@
-// dcit201-assignment1-java-22481188
+## dcit201-assignment1-java-22481188
 Name: DZIMABI RUBY
 ID: 22481188
 Repository:git@github.com:dzimabi-ruby/dcit201-assignment1-java-22481188.git
-// q1-encapsulation
+## q1-encapsulation
 
 Run: `cd q1-encapsulation`, then `javac *.java` and `java WalletTest`
 
@@ -28,7 +28,7 @@ Kofi Boateng (020****543): GHS 500.00 | transactions: 1
 ```
 
 There is no setBalance() because any code could then set any amount and skip the rules. Money should only move through deposit, withdraw and transfer. There is no getPin() because the PIN is secret; the class checks it itself. If balance were public, code could make it negative, add money from nowhere, or avoid the PIN, daily limit and transaction count.
-//q2-inheritance
+##q2-inheritance
 
 Run: `cd q2-inheritance`, then `javac *.java` and `java VehicleTest`
 
@@ -64,7 +64,7 @@ overridden method is final
 
 The method is declared final in Vehicle, so a subclass is not allowed to override it.
 
-// q3-polymorphism
+## q3-polymorphism
 
 Run: `cd q3-polymorphism`, then `javac *.java` and `java PayrollTest`
 
@@ -88,7 +88,7 @@ Compile-time polymorphism: the two overloaded calculateBonus methods. The compil
 
 Run-time polymorphism: the overridden calculatePay() and getRole() methods. Java picks the version from the actual object while the program runs. So although the array type is Employee[], each object prints its own role.
 
-// q4-abstraction
+## q4-abstraction
 
 Run: `cd q4-abstraction`, then `javac *.java` and `java NotificationTest`
 
@@ -122,6 +122,6 @@ new Notification("a", "b");
 
 Notification is abstract: it has methods with no body, so Java will not create an object of it. It is an abstract class because all notifications share fields, a constructor and send(). Schedulable is an interface because it only describes an ability that some notifications have (SMS and email, but not push).
 
-// AI use
+## AI use
 
 I used Claude (an AI tool). It explained the assignment and Git/IntelliJ setup, reviewed my code 
